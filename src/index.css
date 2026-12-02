@@ -1,0 +1,54 @@
+.ConditionalRendering{
+  border: 1px solid #000000;
+  text-align: center;
+  height: 220px;
+  width: 50%;
+  margin: auto;
+}
+form{
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  margin: auto;
+  padding: 10px;
+}
+.MapFunction{
+  border: 1px solid #000000;
+  text-align: center;
+  height: auto;
+  width: 50%;
+  margin: auto;
+}
+table{
+  border: 1px solid #000000;
+  text-align: center;
+  height: auto;
+  width: 100%;
+  margin: auto;
+}
+.Student{
+  border: 1px solid #000000;
+  text-align: center;
+  height: auto;
+  width: auto;
+  margin: auto;
+}
+#studentTable{
+  border:1px solid black;
+  text-align:center;
+}
+#collegeTable{
+  border:1px solid black;
+  text-align:center;
+}
+img{
+  height: 50px;
+  width: 50px;
+}
+.studenttable{
+  text-align: center;
+  height: auto;
+  width: 800px;
+  align-self: center;
+  margin: auto;
+}
